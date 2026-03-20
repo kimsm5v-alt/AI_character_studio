@@ -10,6 +10,7 @@ import {
   Settings,
   Bell,
   User,
+  FileText,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
@@ -140,6 +141,15 @@ export function GNB({ className }: GNBProps) {
 
           {/* Right Actions */}
           <div className="flex items-center gap-2">
+            <Button
+              asChild
+              className="bg-gradient-to-r from-orange-500 to-pink-500 hover:from-orange-600 hover:to-pink-600 text-white font-medium rounded-xl shadow-md hover:shadow-lg transition-all"
+            >
+              <a href="/docs/에듀크랙_서비스_소개서.html" target="_blank" rel="noopener noreferrer">
+                <FileText className="w-4 h-4 mr-2" />
+                서비스 소개
+              </a>
+            </Button>
             <Button
               variant="ghost"
               size="icon"
